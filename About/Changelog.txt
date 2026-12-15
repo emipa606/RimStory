@@ -1,5 +1,9 @@
 # Changelog for RimStory
 
+1.7.1 - Translation update
+Used DeepL to update translations for Korean
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 
